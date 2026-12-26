@@ -1,0 +1,1163 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#0B1020">
+
+    <meta name="description"
+        content="Surafel Erkyihun — Frontend Developer passionate about building beautiful, modern, and interactive web experiences.">
+
+    <meta name="author" content="Surafel Erkyihun">
+
+    <title>Surafel Erkyihun | Frontend Developer</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- JavaScript enabled indicator -->
+    <script>
+        document.documentElement.classList.add("js");
+    </script>
+
+    <!-- Main JavaScript -->
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- =========================================
+         BACKGROUND EFFECTS
+    ========================================== -->
+
+    <div class="sky" aria-hidden="true">
+        <canvas id="skyCanvas"></canvas>
+        <div class="moon"></div>
+    </div>
+
+    <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+
+    <!-- =========================================
+         NAVIGATION
+    ========================================== -->
+
+    <header class="nav" id="nav">
+
+        <div class="container nav-inner">
+
+            <!-- Logo -->
+            <a href="#home" class="brand" aria-label="Go to homepage">
+
+                <span class="brand-mark">SE</span>
+
+                <span class="brand-name">
+                    Surafel Erkyihun
+                </span>
+
+            </a>
+
+
+            <!-- Navigation Links -->
+            <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+
+                <a href="#home" class="nav-link active">Home</a>
+
+                <a href="#about" class="nav-link">About</a>
+
+                <a href="#skills" class="nav-link">Skills</a>
+
+                <a href="#services" class="nav-link">Services</a>
+
+                <a href="#projects" class="nav-link">Projects</a>
+
+                <a href="#journey" class="nav-link">Journey</a>
+
+                <a href="#contact" class="nav-link">Contact</a>
+
+            </nav>
+
+
+            <!-- Navigation Actions -->
+            <div class="nav-actions">
+
+                <!-- Theme Toggle -->
+                <button
+                    class="theme-toggle"
+                    id="themeToggle"
+                    type="button"
+                    aria-label="Toggle color theme">
+
+                    <!-- Sun Icon -->
+                    <svg class="icon-sun"
+                        xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round">
+
+                        <circle cx="12" cy="12" r="4"></circle>
+
+                        <path d="M12 2v2"></path>
+                        <path d="M12 20v2"></path>
+                        <path d="m4.93 4.93 1.42 1.42"></path>
+                        <path d="m17.65 17.65 1.42 1.42"></path>
+                        <path d="M2 12h2"></path>
+                        <path d="M20 12h2"></path>
+                        <path d="m6.35 17.65-1.42 1.42"></path>
+                        <path d="m19.07 4.93-1.42 1.42"></path>
+
+                    </svg>
+
+                    <!-- Moon Icon -->
+                    <svg class="icon-moon"
+                        xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round">
+
+                        <path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6.5 6.5 0 0 0 8.268 8.268c.344-.215.825-.003.803.401"></path>
+
+                    </svg>
+
+                </button>
+
+
+                <!-- Mobile Menu -->
+                <button
+                    class="hamburger"
+                    id="hamburger"
+                    type="button"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false"
+                    aria-controls="navLinks">
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =========================================
+         MAIN CONTENT
+    ========================================== -->
+
+    <main>
+
+
+        <!-- =====================================
+             1. HERO SECTION
+        ====================================== -->
+
+        <section class="hero" id="home">
+
+            <div class="container hero-grid">
+
+
+                <!-- Hero Text -->
+                <div class="hero-copy reveal">
+
+                    <p class="hero-hi">
+                        HELLO, WELCOME TO MY WORLD
+                    </p>
+
+
+                    <h1 class="hero-name">
+                        Surafel Erkyihun
+                    </h1>
+
+
+                    <h2 class="hero-role">
+
+                        I'm a
+                        <span class="typed" id="typed">
+                            Frontend Developer
+                        </span>
+
+                        <span class="caret"></span>
+
+                    </h2>
+
+
+                    <p class="hero-intro" data-bind="intro">
+
+                        I am passionate about creating beautiful,
+                        modern, responsive, and interactive digital
+                        experiences through web technologies.
+
+                    </p>
+
+
+                    <!-- Hero Buttons -->
+                    <div class="hero-cta">
+
+                        <a href="#projects" class="btn btn-primary">
+
+                            Explore My Work
+
+                            <span aria-hidden="true">↗</span>
+
+                        </a>
+
+
+                        <a href="#contact" class="btn btn-ghost">
+
+                            Let's Talk
+
+                        </a>
+
+                    </div>
+
+
+                    <!-- Social Media -->
+                    <div class="socials" data-socials></div>
+
+                </div>
+
+
+
+                <!-- Hero Image -->
+                <div class="hero-visual reveal">
+
+                    <div class="blob blob-1"></div>
+
+                    <div class="blob blob-2"></div>
+
+
+                    <div class="avatar-float">
+
+                        <div class="avatar-ring">
+
+                            <div class="avatar-shell">
+
+                                <img
+                                    id="profileImg"
+                                    src="images/profile.jpg"
+                                    alt="Portrait of Surafel Erkyihun"
+                                    loading="eager">
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Scroll Indicator -->
+            <a href="#about" class="scroll-cue" aria-label="Scroll to about section">
+
+                <span></span>
+
+            </a>
+
+        </section>
+
+
+
+        <!-- =====================================
+             2. ABOUT SECTION
+        ====================================== -->
+
+        <section class="section about" id="about">
+
+            <div class="container">
+
+                <div class="sec-head reveal">
+
+                    <span class="eyebrow">ABOUT ME</span>
+
+                    <h2 class="sec-title">
+                        Get to Know <span class="grad">Me</span>
+                    </h2>
+
+                    <p class="sec-sub">
+                        A little introduction about who I am,
+                        what I do, and what inspires me.
+                    </p>
+
+                </div>
+
+
+                <div class="about-grid">
+
+
+                    <!-- About Image -->
+                    <div class="about-media reveal">
+
+                        <div class="img-shell media-shell">
+
+                            <img
+                                id="aboutImg"
+                                src="images/about.jpg"
+                                alt="Surafel Erkyihun"
+                                loading="lazy">
+
+                        </div>
+
+
+                        <div class="media-badge">
+
+                            <span class="badge-dot"></span>
+
+                            <span>
+                                <strong>Always Learning</strong>
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- About Content -->
+                    <div class="about-content reveal">
+
+                        <h3 class="about-title">
+
+                            Passionate About Technology
+                            & Creative Development
+
+                        </h3>
+
+
+                        <div class="about-text">
+
+                            <p data-bind="about">
+
+                                I am a computer science student
+                                interested in frontend development,
+                                modern web design, and creating
+                                meaningful digital experiences.
+
+                            </p>
+
+                        </div>
+
+
+                        <p class="about-extra" data-bind="motto">
+
+                            Learning, creating, improving,
+                            and turning ideas into reality.
+
+                        </p>
+
+
+
+                        <!-- Personal Information -->
+                        <ul class="facts">
+
+                            <li>
+
+                                <span class="fact-k">Name</span>
+
+                                <span class="fact-v" data-bind="name">
+                                    Surafel Erkyihun
+                                </span>
+
+                            </li>
+
+
+                            <li>
+
+                                <span class="fact-k">Location</span>
+
+                                <span class="fact-v" data-bind="location">
+                                    Ethiopia
+                                </span>
+
+                            </li>
+
+
+                            <li>
+
+                                <span class="fact-k">Experience</span>
+
+                                <span class="fact-v" data-bind="experience">
+                                    Beginner / Student
+                                </span>
+
+                            </li>
+
+
+                            <li>
+
+                                <span class="fact-k">Specialization</span>
+
+                                <span class="fact-v" data-bind="title">
+                                    Frontend Developer
+                                </span>
+
+                            </li>
+
+                        </ul>
+
+
+
+                        <!-- About Buttons -->
+                        <div class="about-cta">
+
+                            <a
+                                href="#contact"
+                                class="btn btn-primary">
+
+                                Contact Me
+
+                            </a>
+
+
+                            <a
+                                href="#"
+                                class="btn btn-ghost"
+                                id="resumeBtn">
+
+                                Download CV
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             3. SKILLS SECTION
+        ====================================== -->
+
+        <section class="section skills" id="skills">
+
+            <div class="container">
+
+                <div class="sec-head reveal">
+
+                    <span class="eyebrow">MY EXPERTISE</span>
+
+                    <h2 class="sec-title">
+                        Technical <span class="grad">Skills</span>
+                    </h2>
+
+                    <p class="sec-sub">
+
+                        Technologies and tools I am learning
+                        and using to build modern web experiences.
+
+                    </p>
+
+                </div>
+
+
+                <!-- JavaScript generates skill cards here -->
+                <div class="skill-grid" id="skillGrid"></div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             4. SERVICES SECTION
+        ====================================== -->
+
+        <section class="section services" id="services">
+
+            <div class="container">
+
+                <div class="sec-head reveal">
+
+                    <span class="eyebrow">WHAT I DO</span>
+
+                    <h2 class="sec-title">
+                        My <span class="grad">Services</span>
+                    </h2>
+
+                    <p class="sec-sub">
+
+                        Creative solutions and digital experiences
+                        focused on quality, usability, and design.
+
+                    </p>
+
+                </div>
+
+
+                <div class="service-grid">
+
+
+                    <!-- Service 1 -->
+                    <article class="card service-card reveal">
+
+                        <div class="service-icon">
+
+                            <svg viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.8"
+                                stroke-linecap="round"
+                                stroke-linejoin="round">
+
+                                <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+                                <path d="M3 9h18"></path>
+                                <path d="M8 4v5"></path>
+
+                            </svg>
+
+                        </div>
+
+
+                        <h3>Web Development</h3>
+
+                        <p>
+                            Building modern and responsive websites
+                            using HTML, CSS, and JavaScript.
+                        </p>
+
+                    </article>
+
+
+
+                    <!-- Service 2 -->
+                    <article class="card service-card reveal">
+
+                        <div class="service-icon">
+
+                            <svg viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.8"
+                                stroke-linecap="round"
+                                stroke-linejoin="round">
+
+                                <rect x="3" y="3" width="18" height="18" rx="3"></rect>
+                                <circle cx="9" cy="9" r="2"></circle>
+                                <path d="m21 15-5-5L5 21"></path>
+
+                            </svg>
+
+                        </div>
+
+
+                        <h3>UI / UX Design</h3>
+
+                        <p>
+                            Creating clean, attractive, and
+                            user-friendly interface experiences.
+                        </p>
+
+                    </article>
+
+
+
+                    <!-- Service 3 -->
+                    <article class="card service-card reveal">
+
+                        <div class="service-icon">
+
+                            <svg viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.8"
+                                stroke-linecap="round"
+                                stroke-linejoin="round">
+
+                                <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+                                <path d="M8 20V4"></path>
+                                <path d="M16 20V4"></path>
+
+                            </svg>
+
+                        </div>
+
+
+                        <h3>Responsive Design</h3>
+
+                        <p>
+                            Developing websites that adapt smoothly
+                            to mobile, tablet, and desktop screens.
+                        </p>
+
+                    </article>
+
+
+
+                    <!-- Service 4 -->
+                    <article class="card service-card reveal">
+
+                        <div class="service-icon">
+
+                            <svg viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.8"
+                                stroke-linecap="round"
+                                stroke-linejoin="round">
+
+                                <path d="m8 8-4 4 4 4"></path>
+                                <path d="m16 8 4 4-4 4"></path>
+                                <path d="m14 4-4 16"></path>
+
+                            </svg>
+
+                        </div>
+
+
+                        <h3>Frontend Development</h3>
+
+                        <p>
+                            Bringing designs to life with
+                            interactive and engaging interfaces.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             5. PROJECTS SECTION
+        ====================================== -->
+
+        <section class="section projects" id="projects">
+
+            <div class="container">
+
+                <div class="sec-head reveal">
+
+                    <span class="eyebrow">MY PORTFOLIO</span>
+
+                    <h2 class="sec-title">
+                        Featured <span class="grad">Projects</span>
+                    </h2>
+
+                    <p class="sec-sub">
+
+                        A selection of my projects, experiments,
+                        and practical development work.
+
+                    </p>
+
+                </div>
+
+
+                <!-- JavaScript generates project cards here -->
+                <div class="project-grid" id="projectGrid"></div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             6. JOURNEY SECTION
+        ====================================== -->
+
+        <section class="section journey" id="journey">
+
+            <div class="container">
+
+                <div class="sec-head reveal">
+
+                    <span class="eyebrow">MY JOURNEY</span>
+
+                    <h2 class="sec-title">
+                        Learning <span class="grad">Journey</span>
+                    </h2>
+
+                    <p class="sec-sub">
+
+                        Every step is an opportunity to learn,
+                        improve, and move closer to my goals.
+
+                    </p>
+
+                </div>
+
+
+                <!-- JavaScript generates timeline here -->
+                <div class="timeline" id="timeline"></div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             7. CONTACT SECTION
+        ====================================== -->
+
+        <section class="section contact" id="contact">
+
+            <div class="container">
+
+                <div class="sec-head reveal">
+
+                    <span class="eyebrow">GET IN TOUCH</span>
+
+                    <h2 class="sec-title">
+                        Let's Work <span class="grad">Together</span>
+                    </h2>
+
+                    <p class="sec-sub">
+
+                        Have a question, an idea, or an opportunity?
+                        I'd love to hear from you.
+
+                    </p>
+
+                </div>
+
+
+
+                <div class="contact-grid">
+
+
+                    <!-- Contact Form -->
+                    <form
+                        class="card contact-form reveal"
+                        id="contactForm"
+                        novalidate>
+
+                        <div class="field">
+
+                            <label for="cf-name">
+                                Your Name
+                            </label>
+
+                            <input
+                                type="text"
+                                id="cf-name"
+                                name="name"
+                                placeholder="Enter your name"
+                                autocomplete="name"
+                                required>
+
+                            <p class="err" id="nameError"></p>
+
+                        </div>
+
+
+
+                        <div class="field">
+
+                            <label for="cf-email">
+                                Email Address
+                            </label>
+
+                            <input
+                                type="email"
+                                id="cf-email"
+                                name="email"
+                                placeholder="Enter your email"
+                                autocomplete="email"
+                                required>
+
+                            <p class="err" id="emailError"></p>
+
+                        </div>
+
+
+
+                        <div class="field">
+
+                            <label for="cf-subject">
+                                Subject
+                            </label>
+
+                            <input
+                                type="text"
+                                id="cf-subject"
+                                name="subject"
+                                placeholder="What is this about?"
+                                required>
+
+                            <p class="err" id="subjectError"></p>
+
+                        </div>
+
+
+
+                        <div class="field">
+
+                            <label for="cf-message">
+                                Your Message
+                            </label>
+
+                            <textarea
+                                id="cf-message"
+                                name="message"
+                                rows="6"
+                                placeholder="Write your message here..."
+                                required></textarea>
+
+                            <p class="err" id="messageError"></p>
+
+                        </div>
+
+
+
+                        <button
+                            type="submit"
+                            class="btn btn-primary btn-block">
+
+                            Send Message
+
+                            <span aria-hidden="true">↗</span>
+
+                        </button>
+
+
+                        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+
+
+                        <p class="form-note">
+
+                            Your message will be prepared using
+                            your email application unless a
+                            working form endpoint is configured.
+
+                        </p>
+
+                    </form>
+
+
+
+                    <!-- Contact Information -->
+                    <div class="contact-side reveal">
+
+
+                        <div class="card info-card">
+
+                            <h3>Contact Information</h3>
+
+
+                            <ul class="info-list">
+
+
+                                <!-- Email -->
+                                <li>
+
+                                    <span class="info-icon">
+
+                                        <svg viewBox="0 0 24 24"
+                                            fill="none"
+                                            stroke="currentColor"
+                                            stroke-width="1.8"
+                                            stroke-linecap="round"
+                                            stroke-linejoin="round">
+
+                                            <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                                            <path d="m3 7 9 6 9-6"></path>
+
+                                        </svg>
+
+                                    </span>
+
+
+                                    <a
+                                        href="mailto:surafelerkyihun0@gmail.com"
+                                        data-href="email"
+                                        data-bind="email">
+
+                                        surafelerkyihun0@gmail.com
+
+                                    </a>
+
+                                </li>
+
+
+
+                                <!-- Phone -->
+                                <li>
+
+                                    <span class="info-icon">
+
+                                        <svg viewBox="0 0 24 24"
+                                            fill="none"
+                                            stroke="currentColor"
+                                            stroke-width="1.8"
+                                            stroke-linecap="round"
+                                            stroke-linejoin="round">
+
+                                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.35 1.9.7 2.79a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.89.35 1.83.58 2.79.7A2 2 0 0 1 22 16.92z"></path>
+
+                                        </svg>
+
+                                    </span>
+
+
+                                    <a
+                                        href="tel:+251907149276"
+                                        data-href="phone"
+                                        data-bind="phone">
+
+                                        +251 907 149 276
+
+                                    </a>
+
+                                </li>
+
+
+
+                                <!-- Location -->
+                                <li>
+
+                                    <span class="info-icon">
+
+                                        <svg viewBox="0 0 24 24"
+                                            fill="none"
+                                            stroke="currentColor"
+                                            stroke-width="1.8"
+                                            stroke-linecap="round"
+                                            stroke-linejoin="round">
+
+                                            <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"></path>
+                                            <circle cx="12" cy="10" r="2.5"></circle>
+
+                                        </svg>
+
+                                    </span>
+
+
+                                    <span data-bind="location">
+                                        Ethiopia
+                                    </span>
+
+                                </li>
+
+                            </ul>
+
+
+                            <h3>Connect With Me</h3>
+
+                            <div class="socials" data-socials></div>
+
+                        </div>
+
+
+
+                        <!-- Inspirational Quote -->
+                        <div class="card quote-card">
+
+                            <p data-bind="footerQuote">
+
+                                "Great things are built one line
+                                of code at a time."
+
+                            </p>
+
+                            <span class="quote-by">
+                                — Keep Learning, Keep Building
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+
+    <footer class="footer">
+
+        <div class="container">
+
+
+            <div class="footer-grid">
+
+
+                <!-- Footer Brand -->
+                <div class="footer-brand">
+
+                    <a href="#home" class="brand">
+
+                        <span class="brand-mark">SE</span>
+
+                        <span class="brand-name">
+                            Surafel Erkyihun
+                        </span>
+
+                    </a>
+
+
+                    <p class="footer-note" data-bind="footerNote">
+
+                        Building creative digital experiences
+                        with passion, curiosity, and technology.
+
+                    </p>
+
+
+                    <div class="socials" data-socials></div>
+
+                </div>
+
+
+
+                <!-- Quick Links -->
+                <div class="footer-col">
+
+                    <h4>Quick Links</h4>
+
+                    <ul>
+
+                        <li><a href="#home">Home</a></li>
+
+                        <li><a href="#about">About</a></li>
+
+                        <li><a href="#skills">Skills</a></li>
+
+                        <li><a href="#projects">Projects</a></li>
+
+                        <li><a href="#contact">Contact</a></li>
+
+                    </ul>
+
+                </div>
+
+
+
+                <!-- Contact -->
+                <div class="footer-col">
+
+                    <h4>Get In Touch</h4>
+
+                    <ul>
+
+                        <li>
+                            <a href="mailto:surafelerkyihun0@gmail.com"
+                                data-href="email"
+                                data-bind="email">
+                                Email Me
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="tel:+251907149276"
+                                data-href="phone"
+                                data-bind="phone">
+                                Call Me
+                            </a>
+                        </li>
+
+                        <li>
+                            <span data-bind="location">
+                                Ethiopia
+                            </span>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+
+                <p class="copy">
+
+                    © <span id="year"></span>
+
+                    <span data-bind="name">
+                        Surafel Erkyihun
+                    </span>
+
+                    . All Rights Reserved.
+
+                </p>
+
+
+                <a href="#home" class="back-top-link">
+
+                    Back to Top ↑
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- =========================================
+         FLOATING BACK TO TOP
+    ========================================== -->
+
+    <button
+        class="to-top"
+        id="toTop"
+        type="button"
+        aria-label="Back to top">
+
+        <svg viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round">
+
+            <path d="m18 15-6-6-6 6"></path>
+
+        </svg>
+
+    </button>
+
+
+</body>
+
+</html>
